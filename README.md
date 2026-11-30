@@ -1,0 +1,87 @@
+# ACE for AI agents
+
+**ACE is a stock market search engine for AI agents.** It reads the annual reports of listed companies in full and
+turns each one into structured facts: what the company does, how it earns and the share of revenue of each
+activity, who it sells to, where it sells and operates, and who its customers, suppliers, partners and competitors
+are. You ask in your own words, in the AI you already use, and it answers with the evidence.
+
+- Website: https://www.acemarketmap.com
+- How ACE works: https://www.acemarketmap.com/about/
+- Questions and answers: https://www.acemarketmap.com/faq/
+
+ACE is free to use today. It is read-only, and it is not investment advice.
+
+## Connect
+
+ACE is a remote MCP server. Sign in with Google.
+
+```
+https://api.acemarketmap.com/mcp
+```
+
+| Where | How |
+|---|---|
+| **Claude** | Add it from Claude's directory: https://claude.ai/directory/connectors/ace |
+| **Claude Code** | `claude mcp add --transport http ace https://api.acemarketmap.com/mcp` |
+| **Cursor** | Add the server address under Settings → MCP, or use the `.mcp.json` in this repository |
+| **ChatGPT** | Add ACE by its server address. Steps: https://www.acemarketmap.com/connect/chatgpt/ |
+| **Any MCP client** | Streamable HTTP at the address above. Steps: https://www.acemarketmap.com/connect/mcp/ |
+
+A project that should always have ACE can copy [`.mcp.json`](.mcp.json):
+
+```json
+{
+  "mcpServers": {
+    "ace": { "type": "http", "url": "https://api.acemarketmap.com/mcp" }
+  }
+}
+```
+
+For a server or a script that cannot sign in through a browser, make a personal key with `npx acemap keys create`
+and send it in the header `Authorization: Bearer ace_...`.
+
+## The command line
+
+```
+npx acemap login
+npx acemap lookup Nvidia
+```
+
+The npm package is [`acemap`](https://www.npmjs.com/package/acemap). It needs Node.js 20.16 or later. More:
+https://www.acemarketmap.com/connect/cli/
+
+## The agent skill
+
+[`skills/ace/SKILL.md`](skills/ace/SKILL.md) teaches an agent how to work with ACE: how to connect, which tool does
+what, and the rules for an answer.
+
+```
+npx skills add ace-market-map/ace-agent
+```
+
+## What to ask
+
+- "Which listed companies are part of physical AI: humanoid robots, autonomous machines and the chips that run them?"
+- "Walk the AI data center supply chain: who supplies Nvidia, and who builds the racks, power and cooling around its chips?"
+- "How does Tesla earn its revenue, and which customers and suppliers does it depend on?"
+
+## What ACE gives an agent
+
+Nine read-only tools: `guide`, `engine_info`, `lookup_companies`, `cast`, `revenue_total`, `fetch_companies`,
+`fetch_notes`, `search_notes`, `similar_companies`.
+
+## In this repository
+
+| File | For |
+|---|---|
+| [`server.json`](server.json) | ACE's entry in the official MCP Registry, `com.acemarketmap/ace` |
+| [`.mcp.json`](.mcp.json) | The server address, in the format MCP clients read |
+| [`skills/ace/SKILL.md`](skills/ace/SKILL.md) | The agent skill |
+| [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) | The plugin description for Cursor |
+
+ACE itself is a hosted service. Its source is not in this repository.
+
+## Publisher
+
+ACE Analytics Ltd. Support: info@acemarketmap.com · [Privacy policy](https://www.acemarketmap.com/privacy/) ·
+[Terms of use](https://www.acemarketmap.com/terms/)

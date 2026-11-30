@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.acemarketmap/ace",
+  "title": "ACE",
+  "description": "Stock market search engine for AI agents: themes, supply chains, revenue, from annual reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.acemarketmap.com",
+  "icons": [
+    { "src": "https://www.acemarketmap.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] },
+    { "src": "https://www.acemarketmap.com/icon.png", "mimeType": "image/png", "sizes": ["96x96"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.acemarketmap.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. A personal key, written as: Bearer ace_... Without it the server asks you to sign in with Google.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

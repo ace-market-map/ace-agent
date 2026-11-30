@@ -1,0 +1,13 @@
+{
+  "name": "ace",
+  "displayName": "ACE",
+  "version": "1.0.0",
+  "description": "Stock market search engine for AI agents: research any theme, find its niche players and walk the supply chain, sourced from annual reports.",
+  "author": {
+    "name": "ACE Analytics Ltd",
+    "email": "info@acemarketmap.com"
+  },
+  "homepage": "https://www.acemarketmap.com",
+  "keywords": ["stock market", "stock research", "finance", "annual reports", "supply chain", "mcp"],
+  "logo": "assets/logo.png"
+}
