@@ -80,6 +80,7 @@ Nine read-only tools: `guide`, `engine_info`, `lookup_companies`, `cast`, `reven
 | [`.mcp.json`](.mcp.json) | The server address, in the format MCP clients read |
 | [`skills/ace/SKILL.md`](skills/ace/SKILL.md) | The agent skill |
 | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) | The plugin description for Cursor |
+| [`hermes/`](hermes/) | The plugin for Hermes Agent: `plugin.json`, `mcp.json` and the skill |
 
 ACE itself is a hosted service. Its source is not in this repository.
 

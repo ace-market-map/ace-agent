@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ace",
+  "version": "1.0.0",
+  "description": "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports.",
+  "author": { "name": "ACE Analytics Ltd", "email": "info@acemarketmap.com", "url": "https://www.acemarketmap.com" },
+  "homepage": "https://www.acemarketmap.com",
+  "repository": "https://github.com/ace-market-map/ace-agent",
+  "keywords": ["stock market", "stock research", "finance", "annual reports", "supply chain", "mcp"]
+}
