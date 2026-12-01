@@ -1,14 +1,18 @@
 ---
 name: ace
-description: Research the stock market with ACE, a search engine over listed companies read from their annual reports. Use when the user asks which companies are in a theme or field, who supplies or buys from a company, what share of revenue comes from an activity, where a company sells or operates, how a company earns, or which companies are similar to another.
+description: "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports. Use when the user asks which companies are in a theme or field, who supplies or buys from a company, what share of revenue comes from an activity, where a company sells or operates, how a company earns, or which companies are similar to another."
 ---
 
-# ACE: stock market research from annual reports
+# ACE: explore the stock market with your AI
 
-ACE (the Asset Classification Engine) holds, for each listed company it covers, a card read from the company's
-annual report: what the company does, how it earns and the share of revenue of each activity, who it sells to,
-where it sells and operates, and who it deals with (customers, suppliers, partners, competitors). Behind each card
-are the notes of the reader that went through the report, with the report's own figures and words.
+ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports.
+
+## What ACE holds
+
+For each listed company it covers, ACE holds a card read from the company's annual report: what the company does,
+how it earns and the share of revenue of each activity, who it sells to, where it sells and operates, and who it
+deals with (customers, suppliers, partners, competitors). Behind each card are the notes of the reader that went
+through the report, with the report's own figures and words.
 
 ACE has no fixed list of industries. The user brings the definition and ACE returns the companies that match it.
 ACE does not reason: it searches, ranks and returns. You do the thinking.
