@@ -27,6 +27,7 @@ https://api.acemarketmap.com/mcp
 | **Claude Code** | `claude mcp add --transport http ace https://api.acemarketmap.com/mcp` |
 | **Cursor** | Add the server address under Settings → MCP, or use the `.mcp.json` in this repository |
 | **ChatGPT** | Add ACE by its server address. Steps: https://www.acemarketmap.com/connect/chatgpt/ |
+| **Cline** | Remote server, Streamable HTTP, at the address above. Steps for an agent: [llms-install.md](llms-install.md) |
 | **Any MCP client** | Streamable HTTP at the address above. Steps: https://www.acemarketmap.com/connect/mcp/ |
 
 A project that should always have ACE can copy [`.mcp.json`](.mcp.json):
@@ -81,6 +82,7 @@ Nine read-only tools: `guide`, `engine_info`, `lookup_companies`, `cast`, `reven
 | [`skills/ace/SKILL.md`](skills/ace/SKILL.md) | The agent skill |
 | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) | The plugin description for Cursor |
 | [`hermes/`](hermes/) | The plugin for Hermes Agent: `plugin.json`, `mcp.json` and the skill |
+| [`llms-install.md`](llms-install.md) | Install steps written for an agent (Cline and others) |
 | [`gemini-extension.json`](gemini-extension.json) | The extension description for Gemini CLI: `gemini extensions install https://github.com/ace-market-map/ace-agent`, then `/mcp auth ace` |
 
 ACE itself is a hosted service. Its source is not in this repository.
