@@ -1,8 +1,8 @@
 {
   "name": "ace",
   "displayName": "ACE",
-  "version": "1.0.0",
-  "description": "Stock market search engine for AI agents: research any theme, find its niche players and walk the supply chain, sourced from annual reports.",
+  "version": "1.0.1",
+  "description": "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports.",
   "author": {
     "name": "ACE Analytics Ltd",
     "email": "info@acemarketmap.com"

@@ -1,9 +1,11 @@
-# ACE for AI agents
+# ACE: explore the stock market with your AI
 
-**ACE is a stock market search engine for AI agents.** It reads the annual reports of listed companies in full and
-turns each one into structured facts: what the company does, how it earns and the share of revenue of each
-activity, who it sells to, where it sells and operates, and who its customers, suppliers, partners and competitors
-are. You ask in your own words, in the AI you already use, and it answers with the evidence.
+**ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports.**
+
+ACE reads the annual reports of listed companies in full and turns each one into structured facts: what the
+company does, how it earns and the share of revenue of each activity, who it sells to, where it sells and operates,
+and who its customers, suppliers, partners and competitors are. You ask in your own words, in the AI you already
+use, and it answers with the evidence.
 
 - Website: https://www.acemarketmap.com
 - How ACE works: https://www.acemarketmap.com/about/
