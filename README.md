@@ -81,6 +81,7 @@ Nine read-only tools: `guide`, `engine_info`, `lookup_companies`, `cast`, `reven
 | [`skills/ace/SKILL.md`](skills/ace/SKILL.md) | The agent skill |
 | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) | The plugin description for Cursor |
 | [`hermes/`](hermes/) | The plugin for Hermes Agent: `plugin.json`, `mcp.json` and the skill |
+| [`gemini-extension.json`](gemini-extension.json) | The extension description for Gemini CLI: `gemini extensions install https://github.com/ace-market-map/ace-agent`, then `/mcp auth ace` |
 
 ACE itself is a hosted service. Its source is not in this repository.
 
