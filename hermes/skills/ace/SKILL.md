@@ -25,9 +25,9 @@ ACE is a remote MCP server. It signs in with Google.
 https://api.acemarketmap.com/mcp
 ```
 
-If ACE is not connected yet, add that address as a remote MCP server (Streamable HTTP). Steps for each client are at
-https://www.acemarketmap.com/connect/ . Where a browser sign-in is not possible, the user can make a personal key
-with `npx acemap keys create` and send it in the header `Authorization: Bearer ace_...`.
+If ACE is not connected yet, add that address as a remote MCP server (Streamable HTTP) with OAuth, then sign in
+with `hermes mcp login ace`. The sign-in opens a browser, so it needs a person: do not start it in an unattended
+session. Steps for each client are at https://www.acemarketmap.com/connect/ .
 
 ## Before the first search
 
@@ -50,30 +50,11 @@ results. Then `engine_info` shows what ACE holds right now.
 
 All nine are read-only.
 
-## Without MCP: the command line
-
-The npm package `acemap` does the same from a terminal. It needs Node.js 20.16 or later; run it with `npx`.
-
-```
-npx acemap login                        sign in with Google (opens a browser)
-npx acemap guide                        read the manual
-npx acemap info                         what ACE holds
-npx acemap lookup <name or ticker>      find a company and its id
-npx acemap companies <id>               read a company's card
-npx acemap similar <id>                 the companies most like it
-npx acemap notes <id>                   the notes of its annual report
-npx acemap notes search <words>         search the notes
-npx acemap cast --file question.json    search companies by theme
-npx acemap revenue --rows ...           add up shares of revenue
-```
-
-Every command takes `--json` and `--help`.
-
 ## Rules for every answer
 
 - Take what companies do, earn and sell, and who they deal with, from ACE, not from memory.
 - Name each company with its ticker, and show the evidence from its annual report.
-- For a share of revenue, use `revenue_total` (or the `revenue` command). Do not add up percentages yourself.
+- For a share of revenue, use `revenue_total`. Do not add up percentages yourself.
 - If ACE holds nothing on something, say so.
 - ACE gives information taken from public annual reports. It is not investment advice, and it may contain errors or
   be out of date.
