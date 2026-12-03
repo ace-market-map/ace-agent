@@ -19,5 +19,8 @@
     "supply chain",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://www.acemarketmap.com/privacy/"
+  "privacyPolicyUrl": "https://www.acemarketmap.com/privacy/",
+  "supportUrl": "https://www.acemarketmap.com/contact/",
+  "termsOfServiceUrl": "https://www.acemarketmap.com/terms/",
+  "documentationUrl": "https://www.acemarketmap.com/connect/claude/"
 }
