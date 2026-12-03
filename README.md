@@ -81,6 +81,7 @@ Nine read-only tools: `guide`, `engine_info`, `lookup_companies`, `cast`, `reven
 | [`.mcp.json`](.mcp.json) | The server address, in the format MCP clients read |
 | [`skills/ace/SKILL.md`](skills/ace/SKILL.md) | The agent skill |
 | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) | The plugin description for Cursor |
+| [`claude/`](claude/) | The plugin for Claude, Cowork and Claude Code: `.claude-plugin/plugin.json`, `.mcp.json` and the skill |
 | [`hermes/`](hermes/) | The plugin for Hermes Agent: `plugin.json`, `mcp.json` and the skill |
 | [`llms-install.md`](llms-install.md) | Install steps written for an agent (Cline and others) |
 | [`gemini-extension.json`](gemini-extension.json) | The extension description for Gemini CLI: `gemini extensions install https://github.com/ace-market-map/ace-agent`, then `/mcp auth ace` |
@@ -91,3 +92,7 @@ ACE itself is a hosted service. Its source is not in this repository.
 
 ACE Analytics Ltd. Support: info@acemarketmap.com · [Privacy policy](https://www.acemarketmap.com/privacy/) ·
 [Terms of use](https://www.acemarketmap.com/terms/)
+
+## Licence
+
+The files in this repository are under the [MIT licence](LICENSE). ACE itself, the service at `api.acemarketmap.com`, is not open source.
