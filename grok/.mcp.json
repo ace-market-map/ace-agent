@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ace": {
+      "type": "http",
+      "url": "https://api.acemarketmap.com/mcp"
+    }
+  }
+}
