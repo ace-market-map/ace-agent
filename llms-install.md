@@ -59,6 +59,6 @@ Then send it as a header. Never invent a key and never print the user's key back
 
 ## Check that it works
 
-Call the `engine_info` tool. It returns what ACE holds right now. Then read the manual with the `guide` tool before the first search.
+Call the `stock_engine_info_coverage_and_filter_names` tool. It returns what ACE holds right now. Then read the manual with the `guide_stock_research_manual` tool before the first search.
 
-All nine tools are read-only: `guide`, `engine_info`, `lookup_companies`, `cast`, `revenue_total`, `fetch_companies`, `fetch_notes`, `search_notes`, `similar_companies`.
+All ten tools are read-only: `guide_stock_research_manual`, `stock_engine_info_coverage_and_filter_names`, `stock_lookup_by_ticker_isin_or_name`, `search_stocks_by_theme`, `sum_and_screen_stock_revenue_breakdown_percentages`, `fetch_stock_profiles`, `fetch_stock_annual_report_notes`, `search_stock_annual_report_notes`, `similar_stocks_and_peers`, `present_stock_research_page`.

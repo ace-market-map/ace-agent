@@ -16,7 +16,7 @@ There is no code, no hook, no command and no local process. Nothing is installed
 
 - You sign in with a Google account in the browser, the first time ACE is used. No API key or secret is stored in the plugin.
 - Your questions (themes, company names, filters) are sent to `api.acemarketmap.com`. The Google sign-in gives ACE your basic profile: name, email address and picture.
-- All nine tools are read-only: `guide`, `engine_info`, `lookup_companies`, `cast`, `revenue_total`, `fetch_companies`, `fetch_notes`, `search_notes`, `similar_companies`. Nothing is written, sent, deleted or spent.
+- All ten tools are read-only: `guide_stock_research_manual`, `stock_engine_info_coverage_and_filter_names`, `stock_lookup_by_ticker_isin_or_name`, `search_stocks_by_theme`, `sum_and_screen_stock_revenue_breakdown_percentages`, `fetch_stock_profiles`, `fetch_stock_annual_report_notes`, `search_stock_annual_report_notes`, `similar_stocks_and_peers`, `present_stock_research_page`. Nothing is written, sent, deleted or spent.
 
 ## What to ask
 
