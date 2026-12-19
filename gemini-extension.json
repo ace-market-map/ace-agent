@@ -1,6 +1,6 @@
 {
   "name": "ace",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports.",
   "mcpServers": {
     "ace": {

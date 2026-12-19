@@ -34,7 +34,7 @@ hermes mcp login ace
 
 ## What the server gives the agent
 
-Nine tools, all read-only: `guide`, `engine_info`, `lookup_companies`, `cast`, `revenue_total`, `fetch_companies`, `fetch_notes`, `search_notes`, `similar_companies`.
+Ten tools, all read-only: `guide_stock_research_manual`, `stock_engine_info_coverage_and_filter_names`, `stock_lookup_by_ticker_isin_or_name`, `search_stocks_by_theme`, `sum_and_screen_stock_revenue_breakdown_percentages`, `fetch_stock_profiles`, `fetch_stock_annual_report_notes`, `search_stock_annual_report_notes`, `similar_stocks_and_peers`, `present_stock_research_page`.
 
 ## What you should know
 
