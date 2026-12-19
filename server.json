@@ -2,8 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.acemarketmap/ace",
   "title": "ACE",
+  "repository": { "url": "https://github.com/ace-market-map/ace-agent", "source": "github" },
   "description": "Stock market search engine for AI agents: themes, supply chains, revenue, from annual reports.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.acemarketmap.com",
   "icons": [
     { "src": "https://www.acemarketmap.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] },
